@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import MapView from "./components/MapView";
 import LocationButton from "./components/LocationButton";
 import { fetchLocationByIP } from "./utils/ipLocation";
-import "./config/leafLetIcons"; // fix leaflet icons globally
+import "./config/leafLetIcons";
 import Container from "@mui/material/Container";
 import Box from "@mui/material/Box";
 import "./App.css";

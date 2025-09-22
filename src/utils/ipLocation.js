@@ -1,4 +1,3 @@
-// IP Locating (CORS-friendly)
 export async function fetchLocationByIP() {
   try {
     const res = await fetch("https://ipwho.is/");
